@@ -1,0 +1,111 @@
+.journey{
+
+    padding:100px 8%;
+    background:#f8fafc;
+
+}
+
+.journey-header{
+
+    text-align:center;
+    margin-bottom:70px;
+
+}
+
+.journey h2{
+
+    font-size:52px;
+    margin-bottom:20px;
+    color:#111827;
+
+}
+
+.journey-subtitle{
+
+    font-size:20px;
+    color:#6b7280;
+    max-width:850px;
+    margin:auto;
+    line-height:1.8;
+
+}
+
+.timeline{
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+
+}
+
+.week-card{
+
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 15px 40px rgba(0,0,0,.06);
+
+    transition:0.3s;
+
+    display:flex;
+    flex-direction:column;
+
+    min-height:270px;
+
+}
+
+.week-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.week-number{
+
+    display:inline-block;
+    width:fit-content;
+
+    padding:8px 18px;
+
+    background:#eef2ff;
+    color:#4f46e5;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+    margin-bottom:25px;
+
+}
+
+.week-card h3{
+
+    font-size:28px;
+    margin-bottom:20px;
+    color:#111827;
+
+}
+
+.week-card p{
+
+    color:#6b7280;
+    line-height:1.8;
+    font-size:17px;
+
+}
+
+@media(max-width:900px){
+
+.timeline{
+
+grid-template-columns:1fr;
+
+}
+
+.journey h2{
+
+font-size:40px;
+
+}
+
+}
