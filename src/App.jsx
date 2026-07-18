@@ -4,6 +4,7 @@ import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import PainPoints from "./components/PainPoints";
 import WhyConfidence from "./components/WhyConfidence";
+import WhoIsThisFor from "./components/WhoIsThisFor";
 import Journey from "./components/Journey";
 import FAQ from "./components/FAQ";
 import WhatsAppButton from "./components/WhatsAppButton";
@@ -21,6 +22,8 @@ function App() {
       <PainPoints />
 
       <WhyConfidence />
+
+      <WhoIsThisFor />
 
       <Journey />
 

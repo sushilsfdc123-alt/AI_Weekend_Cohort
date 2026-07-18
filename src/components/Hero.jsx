@@ -1,3 +1,5 @@
+
+import "../styles/hero.css";
 function Hero({ onReserveClick }) {
   return (
     <section className="hero">

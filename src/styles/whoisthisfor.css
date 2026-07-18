@@ -1,0 +1,89 @@
+.audience-section {
+    padding: 80px 20px;
+    background: #f8fafc;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.audience-section h2 {
+    text-align: center;
+    font-size: 2.2rem;
+    color: #0f172a;
+    margin-bottom: 20px;
+}
+
+.audience-subtitle {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    color: #475569;
+    line-height: 1.8;
+    margin-bottom: 60px;
+    font-size: 1.05rem;
+}
+
+.audience-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.audience-card {
+    background: white;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(15,23,42,.08);
+    transition: all .3s ease;
+}
+
+.audience-card:hover {
+    transform: translateY(-6px);
+}
+
+.audience-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.audience-card h3 {
+    margin-bottom: 15px;
+    color: #0f172a;
+}
+
+.audience-card p {
+    color: #475569;
+    line-height: 1.7;
+}
+
+.audience-footer {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.audience-footer strong {
+    display: block;
+    font-size: 1.2rem;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.audience-footer p {
+    color: #475569;
+    max-width: 700px;
+    margin: auto;
+}
+
+@media(max-width:768px){
+
+    .audience-grid{
+        grid-template-columns:1fr;
+    }
+
+    .audience-section h2{
+        font-size:1.8rem;
+    }
+
+}

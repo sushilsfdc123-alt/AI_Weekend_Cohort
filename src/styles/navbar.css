@@ -14,10 +14,11 @@
 .logo {
   font-size: 28px;
   font-weight: 700;
+  color: #111827;
 }
 
 .logo span {
-  color: #4f46e5;
+  color: #4F46E5;
 }
 
 .nav-links {
@@ -30,13 +31,26 @@
   text-decoration: none;
   color: #374151;
   font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #4F46E5;
 }
 
 .nav-links button {
-  background: #111827;
+  background: #4F46E5;
   color: white;
   border: none;
-  padding: 12px 22px;
+  padding: 12px 24px;
   border-radius: 10px;
+  font-weight: 600;
   cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-links button:hover {
+  background: #4338CA;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.25);
 }
